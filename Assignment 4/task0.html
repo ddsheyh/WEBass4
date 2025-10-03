@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part 1</title>
+    <link rel="stylesheet" href="task0.css">
+</head>
+<body>
+    <section class="typography-section">
+        <div class="container">
+            <h1>Responsive Typography Example</h1>
+            <p class="lead">This text changes size based on your screen width</p>
+            <p>I'd rather lie than to lose you, girl <br>
+            I'd rather lie than confuse you, girl <br>
+            Truth is, we lapped them, they want us gone <br>
+            Truth is, they can't handle me at the top <br>
+            I'd rather spare you the details, my love <br>
+            Oh, I'd rather (Wake up, F1LTHY) <br>
+            I'd rather lie than lose you, I'd rather lie (Swamp Izzo, hahaha) <br>
+            I'd rather, I'd rather <br>
+            I'd rather lie than lose you, I'd rather lie <br>
+            I'd rather, I'd rather <br>
+            I'd rather lie than lose you</p> <br>
+            <div class="screen-size">
+                Current screen size: <span id="size-info">Calculating...</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="layout-section">
+        <div class="container">
+            <h1>Responsive Box Layout</h1>
+            <div class="boxes">
+                <div class="box box-1">
+                    <h3>Box 1 (Playboi Carti & Travis Scott - WAKE UP F1LTHY Lyrics)</h3>
+                    <p>Uh, F1LTHY said, "Wake up, wake up" (Wow) <br>
+                    Uh, had to go get the cake, cake up, uh <br>
+                    Racks on me, racks up, racks up <br>
+                    Uh, money on the floor, different hoes</p> <br>
+                </div>
+                <div class="box box-2">
+                    <h3>Box 2 (rommulas & 2hollis - left to right Lyrics)</h3>
+                    <p>Estoy en la calle como "mm, mm" <br>
+                    Tengo mucha' Mexicana', novia', mm, mm <br>
+                    Ella pensaba que yo soy güero <br>
+                    Yeah, I'm really fuckin' winning, need a medal <br>
+                    I ain't really tryna squash shit, I ain't tryna settle <br>
+                    If you really tryna hate, you can motherfuckin' kick pebbles <br>
+                    Yeah, the bottom of my red soles <br>
+                    She wan' hit YSL, then she wanna head home <br>
+                    Mm, got this bitch feelin' like, "Mm, mm" <br>
+                    Mm, got this bitch feelin' like, "Mm, mm" <br>
+                    Mm, mm, mm <br>
+                    Mm, oh yeah, got yo' girl like (Mm-mm) <br>
+                    Oh yeah, got yo' girl like</p> <br>
+                </div>
+                <div class="box box-3">
+                    <h3>Box 3 (OG Buda - Порш Lyrics)</h3>
+                    <p>Porsche стоит снаружи греется на солнце (Е) <br>
+                    Ты нас ненавидишь, ха-ха, мы подонки (Ха, ха, ха) <br>
+                    Ты не мой братишка, muhfucker, you don't even know me (Nah) <br>
+                    Говори со мной на вы, да, я big boy, да, я big homie (У-у) <br>
+                    Котлы за пять лямов, и они ща on me (У-у) <br>
+                    Взял братишке тоже, ведь я помню свои корни (Да) <br>
+                    Не могу с тобой ебаться — ты шутка, ты corny <br>
+                    Каждый второй орёт, что он G.O.A.T., считаю это спорным (Е)</p> <br>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function updateSizeInfo() {
+            const width = window.innerWidth;
+            let size = 'Mobile';
+            if (width >= 1024) size = 'Desktop';
+            else if (width >= 768) size = 'Tablet';
+            document.getElementById('size-info').textContent = `${size} (${width}px)`;
+        }
+        window.addEventListener('resize', updateSizeInfo);
+        updateSizeInfo();
+    </script>
+</body>
+</html>
